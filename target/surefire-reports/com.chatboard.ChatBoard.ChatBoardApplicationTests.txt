@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.chatboard.ChatBoard.ChatBoardApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.029 s - in com.chatboard.ChatBoard.ChatBoardApplicationTests

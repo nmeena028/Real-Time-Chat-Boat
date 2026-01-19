@@ -1,0 +1,4 @@
+com\chatboard\ChatBoard\ChatBoardApplication.class
+com\chatboard\ChatBoard\config\WebSocketConfig.class
+com\chatboard\ChatBoard\model\ChatMessage.class
+com\chatboard\ChatBoard\controller\Controller.class
